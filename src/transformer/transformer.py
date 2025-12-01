@@ -219,7 +219,7 @@ optimizer = optim.Adam(transformer.parameters(), lr=0.0001, betas=(0.9, 0.98), e
 
 # 训练循环
 transformer.train()
-for epoch in range(100):
+for epoch in range(1000):
     optimizer.zero_grad()  # 清空梯度，防止累积
     
     # 输入目标序列时去掉最后一个词（用于预测下一个词）
