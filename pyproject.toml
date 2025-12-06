@@ -7,7 +7,7 @@ dependencies = [
     "torchvision>=0.24.1",
     "torchaudio==2.9.1",
     "oceanbase-mcp>=0.0.3",
-    "pymilvus>=2.6.5",
+    "pymilvus[bulk-writer]>=2.6.5",
 ]
 
 [[tool.uv.index]]
