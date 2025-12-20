@@ -55,7 +55,7 @@ def run_torch_benchmark():
     total_ops = num_threads * iterations
     ops_per_sec = total_ops / duration
     print(f"⚡ 吞吐量: {ops_per_sec:.2f} matmul/sec")
-    print(f"✅ 测试完成")
+    print("✅ 测试完成")
 
 if __name__ == "__main__":
     # 确保 PyTorch 限制内部并行度，强迫它依赖 Python 线程调度

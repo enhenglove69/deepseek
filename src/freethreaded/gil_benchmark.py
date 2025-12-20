@@ -9,7 +9,7 @@ def cpu_intensive_task(n):
         math.sqrt(n * n + 1.5)
 
 def run_benchmark():
-    print(f"🚀 开始基准测试...")
+    print("🚀 开始基准测试...")
     
     # 参数设置
     num_threads = 4        # 线程数
@@ -32,7 +32,7 @@ def run_benchmark():
     duration = end_time - start_time
     
     print(f"⏱️  总耗时: {duration:.4f} 秒")
-    print(f"✅ 测试完成")
+    print("✅ 测试完成")
 
 if __name__ == "__main__":
     run_benchmark()
